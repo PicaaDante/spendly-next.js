@@ -1,7 +1,7 @@
 import { getExpenses, getBudgets } from "@/lib/expenses";
 import { CATEGORIES } from "@/lib/categories";
 import { formatMoney, sum, getMonths, formatMonth } from "@/lib/helpers";
-import Filters from "@/components/Filter";
+import Filters from "@/components/Filters";
 import Link from "next/link";
 import DeleteButton from "@/components/DeleteButton";
 import BudgetBar from "@/components/BudgetBar";
