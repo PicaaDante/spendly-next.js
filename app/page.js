@@ -52,12 +52,12 @@ export default async function HomePage({ searchParams }) {
           <BudgetBar
             key={name}
             category={name}
-            spent={sum(monthExpenses.filter((expense) => expense.category === name))}
+            spent={sum(
+              monthExpenses.filter((expense) => expense.category === name),
+            )}
             budget={budgets[name]}
-            />
+          />
         ))}
-        
-        }
       </section>
 
       <section className="card">
